@@ -4,7 +4,7 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "description": "Storage meta plugin — owns the AgentDatabase contract and StorageProvider interface, and provides the adapter registry for concrete storage providers.",
+  "description": "Storage meta plugin \u2014 owns the AgentDatabase contract and StorageProvider interface, and provides the adapter registry for concrete storage providers.",
   "engines": {
     "bun": ">=1.4.4"
   },
@@ -72,7 +72,8 @@
     "dist/**/*",
     "!dist/**/*.map",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "vibe-plugin.sig.json"
   ],
   "packageManager": "bun@1.4.4",
   "boff": {
